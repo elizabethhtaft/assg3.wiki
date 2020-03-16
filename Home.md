@@ -1,5 +1,4 @@
 To do:
-* validate code
-* test in Firefox
-* upload to web server
+* test in Chrome
 * write reflection
+* upload to web server
